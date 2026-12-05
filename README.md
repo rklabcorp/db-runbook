@@ -1,6 +1,6 @@
 # db-runbook
 
-A Guideline For You to Get Ready for Database Manager Working.
+A Guideline For EveryOne to Get Ready for Database Manager Working.
 
 ## First Page
 
