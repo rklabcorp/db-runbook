@@ -1,10 +1,11 @@
 # db-runbook
-A Guideline For You to ready for Database Manager Working. 
 
-The project isn't finished yet as it still needs some adjustments. It's currently running locally and will be deployed once it's ready. You can check the first screenshot for reference.
+A Guideline For You to Get Ready for Database Manager Working.
 
-### First Page
-![First Page](assets/first-page.png)
+## First Page
 
-### Coding
-![Coding](assets/coding.png)
+![First Page](./Frist%20Page.PNG)
+
+## Coding
+
+![Coding](./Coding.PNG)
